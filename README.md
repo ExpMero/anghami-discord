@@ -1,3 +1,5 @@
+![discord:8xp](preview.png)
+
 # 🎶 Anghami → Discord Rich Presence  
 
 This project integrates **Anghami** (music player) with **Discord Rich Presence**.  
